@@ -52,7 +52,8 @@ Currently, I'm an **Embedded Software Engineer at 3a** (Turin), working on embed
  
 | Period | Role | Focus |
 | --- | --- | --- |
-| 2026 – now | **Embedded Software Engineer**, 3a (Turin) | Embedded solutions for meteorological stations, ML pipelines for image classification, web applications |
+| 2026 - Now | **Junior Embedded Software Engineer**, Agap2 | Firmware development, RTOS configuration and integration, Embeded linux app development |
+| 2026 | Embedded Software Engineer, 3a (Turin) | Embedded solutions for meteorological stations, ML pipelines for image classification, web applications |
 | 2026 | Embedded Engineer Intern, 3a | Edge computing on Raspberry Pi, REST API with FastAPI, computer vision pipelines on Google Cloud |
 | 2025 | Software QA Engineer Intern, BEOND (Turin) | Automated tests for model-based and AUTOSAR software and low-level drivers, with CPPTest and CANTATA |
 | 2023 | Solutions Engineer Intern, Nokia (Bogotá) | Cloud packet core test cases, KPI reporting, troubleshooting |
